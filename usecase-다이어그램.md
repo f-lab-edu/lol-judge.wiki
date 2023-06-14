@@ -1,0 +1,1 @@
+![](https://github.com/f-lab-edu/lol-judge/blob/master/doc/usecase.jpg)
